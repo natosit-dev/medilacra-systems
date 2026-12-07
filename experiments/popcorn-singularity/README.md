@@ -1,0 +1,2 @@
+# Popcorn Singularity interactive lab
+Static site, no dependencies. Serve repository root over HTTP and open /experiments/popcorn-singularity/. Recorded data embedded from f8cf7bfb5ab76c5dace4b533507fa13b0e4ac2a7c15bb20f7b661882176b38c2; browser simulator functions copied from that commit. Interactive traces are distinct from recorded benchmark results. Initial CI failed at checkout; no claim of CI verification. Catalog entry links directly to the page.

@@ -126,5 +126,15 @@
         "repo": "natosit-dev/piqitt_connect",
         "branch": "main",
         "path": "README.md"
+    },
+    {
+        "id": "popcorn-singularity",
+        "title": "The Popcorn Singularity — SNN Laboratory",
+        "date": "2026-12-06",
+        "sections": [
+            "experiments"
+        ],
+        "type": "interactive experiment",
+        "localPage": "experiments/popcorn-singularity/"
     }
 ]

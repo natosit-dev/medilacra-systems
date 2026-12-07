@@ -58,7 +58,7 @@ function renderCatalog(catalog, section) {
 
         link(
             item.title,
-            `?doc=${encodeURIComponent(item.id)}`,
+            item.localPage || `?doc=${encodeURIComponent(item.id)}`,
             row
         );
 
@@ -160,6 +160,10 @@ async function init() {
                 throw new Error("Document not found.");
             }
 
+            if (item.localPage) {
+                window.location.replace(item.localPage);
+                return;
+            }
             await renderDocument(item);
 
         } else {
